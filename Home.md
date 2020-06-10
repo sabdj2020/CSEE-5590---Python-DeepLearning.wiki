@@ -12,7 +12,7 @@ Welcome to the CSEE-5590---Python-DeepLearning wiki!
 
 ![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP1/Documentation/screenshot/reverse-delete-output.JPG)
 
-     – Take two numbers from user and perform arithmetic operations on them.
+Take two numbers from user and perform arithmetic operations on them.
 
 ![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP1/Documentation/screenshot/arithmetic.JPG)
 
@@ -22,5 +22,12 @@ Welcome to the CSEE-5590---Python-DeepLearning wiki!
 •I love playing with python
 •Sample output:
 •I love playing with pythons
+
+
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP1/Documentation/screenshot/pytopys.JPG)
+
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP1/Documentation/screenshot/pytopys-out.JPG)
+
+
 
 
