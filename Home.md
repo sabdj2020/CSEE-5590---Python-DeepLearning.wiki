@@ -2,7 +2,9 @@ Welcome to the CSEE-5590---Python-DeepLearning wiki!
 
 # Python ICP1-Description
 
-1. State differences between Python 2 and Python 3 version. 
+1. State differences between Python 2 and Python 3 version.
+
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP1/Documentation/screenshot/py2vspy3.JPG) 
 
 2. Write a python program for the following:
     –Input the string “Python” as a list of characters from console, delete at least 2 characters, reverse the resultant           string and print it.
