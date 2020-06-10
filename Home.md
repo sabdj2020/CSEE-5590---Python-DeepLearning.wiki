@@ -18,7 +18,7 @@ Sample input:
 
 ![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP1/Documentation/screenshot/reverse-delete-output.JPG)
 
--Take two numbers from user and perform arithmetic operations on them.
+      -Take two numbers from user and perform arithmetic operations on them.
 
 ![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP1/Documentation/screenshot/arithmetic.JPG)
 
