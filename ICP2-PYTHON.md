@@ -11,8 +11,10 @@ N: No of students (Read input from user)<BR>
 _## Task1:_
 
 ## Write a program that returns every other char of a given string starting with first using a function named “string_alternative”
-  Str = “Good evening”
-  Output: Go vnn
+  `Str = “Good evening”`
+  `Output: Go vnn`
+***
+
 ***
 
 Note: You need to create a function named “string_alternative” for this program and call it from main function.
