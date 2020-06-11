@@ -5,7 +5,7 @@ _## Task1:_
 2) List comprehensions <BR>
 N: No of students (Read input from user)<BR>
   ###  -Ex: 	<BR>
-     L1: [150,155, 145, 148]<BR>
-   -Output: [68.03, 70.3, 65.77, 67.13]<BR>
+     L1: [150,155, 145, 148]
+     Output: [68.03, 70.3, 65.77, 67.13]<BR>
 
 _## Task1:_
