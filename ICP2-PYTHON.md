@@ -1,4 +1,7 @@
 # ICP2 PYTHON
+task1: Write a program, which reads weights (lbs.) of N students into a list and convert these weights to kilograms in a separate
+task2:Write a program that returns every other char of a given string starting with first using a function named “string_alternative”
+task3:  Write a python program to find the wordcount in a file for each line and then print the output. Finally store the output back to the file.
 _## Task1:_
 ## Write a program, which reads weights (lbs.) of N students into a list and convert these weights to kilograms in a separate list using:
 1) Loops and<BR>
