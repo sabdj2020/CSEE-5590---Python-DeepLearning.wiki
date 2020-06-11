@@ -18,7 +18,7 @@ _## Task2:_
 Note: You need to create a function named “string_alternative” for this program and call it from main function.
 ***
 
-_## Task2:_
+_## Task3:_
 
 ## Write a python program to find the wordcount in a file for each line and then print the output. Finally store the output back to the file.
        Input: a file includes two line
