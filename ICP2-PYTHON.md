@@ -7,15 +7,28 @@ N: No of students (Read input from user)<BR>
   ###  Ex: 	<BR>
      L1: [150,155, 145, 148]
      Output: [68.03, 70.3, 65.77, 67.13]
-
-_## Task1:_
+***
+_## Task2:_
 
 ## Write a program that returns every other char of a given string starting with first using a function named “string_alternative”
     Str = “Good evening”`
     Output: Go vnn`
-***
 
-***
 
 Note: You need to create a function named “string_alternative” for this program and call it from main function.
+***
+
+_## Task2:_
+
+## Write a python program to find the wordcount in a file for each line and then print the output. Finally store the output back to the file.
+       Input: a file includes two line
+       Python Course
+       Deep Learning Course 
+       Output:
+       Python: 1
+       Course: 2
+       Deep: 1
+       Learning: 1
+Note: Your program should work for any number of lines. 
+
 
