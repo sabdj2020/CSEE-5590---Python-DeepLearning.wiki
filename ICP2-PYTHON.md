@@ -4,8 +4,14 @@ _## Task1:_
 1) Loops and<BR>
 2) List comprehensions <BR>
 N: No of students (Read input from user)<BR>
-  ###  -Ex: 	<BR>
+  ###  Ex: 	<BR>
      L1: [150,155, 145, 148]
      Output: [68.03, 70.3, 65.77, 67.13]<BR>
 
 _## Task1:_
+
+## Write a program that returns every other char of a given string starting with first using a function named “string_alternative”
+  Str = “Good evening”
+  Output: Go vnn
+Note: You need to create a function named “string_alternative” for this program and call it from main function.
+
