@@ -13,7 +13,7 @@ N: No of students (Read input from user)<BR>
   -using input() method to get a number of students. <br>
   -for loop to get weight in LBs for each student in the given range .<br>
   -each weight is multiplied by the unit 0.453592 and appended to a weight list.<br>
-
+## code
 ![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP2/screenshot/lbTokg.JPG)
 <br>
 ## output
@@ -27,6 +27,12 @@ _## Task2:_
 
 
 Note: You need to create a function named “string_alternative” for this program and call it from main function.
+
+## code
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP2/screenshot/alt.JPG)
+<br>
+## output
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP2/screenshot/altOut.JPG)
 ***
 
 _## Task3:_
