@@ -11,7 +11,7 @@ N: No of students (Read input from user)<BR>
      Output: [68.03, 70.3, 65.77, 67.13]
 
   -using input() method to get a number of students. <br>
-  -for loop to get weight in LBs for each student in the given range .<bt>
+  -for loop to get weight in LBs for each student in the given range .<br>
   -each weight is multiplied by the unit 0.453592 and appended to a weight list.<br>
 
 
