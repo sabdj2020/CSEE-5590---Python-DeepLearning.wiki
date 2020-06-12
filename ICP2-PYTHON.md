@@ -48,4 +48,10 @@ _## Task3:_
        Learning: 1
 Note: Your program should work for any number of lines. 
 
+## code
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP2/screenshot/wordcount.JPG)
+<br>
+## output
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP2/screenshot/wordcountOut.JPG)
+
 
