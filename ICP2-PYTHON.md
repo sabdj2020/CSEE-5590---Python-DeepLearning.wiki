@@ -14,7 +14,10 @@ N: No of students (Read input from user)<BR>
   -for loop to get weight in LBs for each student in the given range .<br>
   -each weight is multiplied by the unit 0.453592 and appended to a weight list.<br>
 
-
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP2/screenshot/lbTokg.JPG)
+<br>
+## output
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP2/screenshot/outputLbTokg.JPG)
 ***
 _## Task2:_
 
