@@ -2,7 +2,7 @@
 **Tasks2:** Web Scraping<br>
 **Tasks3:** Numpy <br>
 
-**## Tasks1: classes and inheritance** 
+## Tasks1: classes and inheritance 
 * Create a class Employee and then do the following
 * Create a data member to count the number of Employees
 * Create a constructor to initialize name, family, salary, department
