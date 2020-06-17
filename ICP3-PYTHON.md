@@ -18,6 +18,13 @@ Write a simple program that parse a Wiki page mentioned below and follow the ins
 * Iterate over each tag(above) then return the link using attribute "href" using get
 * Save all the links in the file
 
+## Tasks3: Numpy
+Using NumPy create random vector of size 15 having only Integers in the range 1-20. 
+Then reshape the array to 3 by 5
+Then replace the max in each row by 0
+(you can NOT implement it via for loop. You need to use np.where, reshape)
+
+
 
 
 
