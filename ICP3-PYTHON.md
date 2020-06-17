@@ -10,12 +10,12 @@
 * Create a Fulltime Employee class and it should inherit the properties of Employee class
 * Create the instances of Fulltime Employee class and Employee class and call their member functions.
 
-https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP3/Documentation/screen/task1-code.JPG
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP3/Documentation/screen/task1-code.JPG )
 
-https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP3/Documentation/screen/task1-code2.JPG
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP3/Documentation/screen/task1-code2.JPG)
 ### OUTPUT
 
-https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP3/Documentation/screen/task1-out.JPG
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP3/Documentation/screen/task1-out.JPG)
 
 ## Tasks2: Web Scraping <br>
 Write a simple program that parse a Wiki page mentioned below and follow the instructions:
