@@ -10,7 +10,7 @@
 * Create a Fulltime Employee class and it should inherit the properties of Employee class
 * Create the instances of Fulltime Employee class and Employee class and call their member functions.
 
-**## Tasks2: Web Scraping **<br>
+## Tasks2: Web Scraping <br>
 Write a simple program that parse a Wiki page mentioned below and follow the instructions:
 * https://en.wikipedia.org/wiki/Deep_learning
 * Print out the title of the page
