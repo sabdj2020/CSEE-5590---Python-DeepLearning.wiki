@@ -12,5 +12,13 @@ yes,we should keep this feature, because we can quickly analyze our feature corr
 
 ## Task2: Implement Naïve Bayes method using scikit-learn library
 
+### CODE:
+
+### OUTPUT:
+
 
 ## Task3: Implement linear SVM method using scikit library
+
+### CODE:
+
+### OUTPUT:
