@@ -33,13 +33,16 @@ yes,we should keep this feature, because When we see the correlation between gen
 
 
 ## Task3: Implement linear SVM method using scikit library
+* Use dataset available in https://umkc.box.com/s/ea6wn1cidukan67t02j60nmp1ljln3kd 
 * import libraries
 * load glass data set
 * select the feature column
 * select the target column
-* using train_test_split() to split data 
+* using train_test_split() to split data and create training and testing part
 * using LinearSVC() to create SVM model 
 * using fit() to train data
+* Evaluate the model on testing part using score and 
+
 ### CODE:
 ![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP4/Documentation/screen/code3.JPG)
 ![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP4/Documentation/screen/code32.JPG)
