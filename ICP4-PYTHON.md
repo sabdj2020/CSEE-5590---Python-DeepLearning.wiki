@@ -3,16 +3,24 @@
 * **Task3:** Implement linear SVM method using scikit library
 
 ## Task1: find the correlation between ‘survived’ (target column) and ‘sex’ column for the Titanic use case in class
+* import libraries.
+* read csv file using pandas library (pd.read_csv). 
+* find correlation 
 ### CODE:
 ![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP4/Documentation/screen/code1.JPG)
 ### OUTPUT:
 ![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP4/Documentation/screen/output1.JPG)
 ### Do you think we should keep this feature?
-yes,we should keep this feature, because we can quickly analyze our feature correlations by pivoting features against each other and We can only do so at this stage for features which do not have any empty values and these features doesn't have empty value. 
-
+yes,we should keep this feature, because When we see the correlation between gender and survival, the correlation rate between Sex and survival is significant.
 
 ## Task2: Implement Naïve Bayes method using scikit-learn library
-
+* import libraries
+* load glass data set
+* select the feature column
+* select the target column
+* using train_test_split() to split data 
+* using GaussianNB() to create Naïve Bayes model 
+* using fit() to train data
 ### CODE:
 ![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP4/Documentation/screen/code2.JPG)
 ![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP4/Documentation/screen/code22.JPG)
@@ -22,6 +30,13 @@ yes,we should keep this feature, because we can quickly analyze our feature corr
 
 
 ## Task3: Implement linear SVM method using scikit library
+* import libraries
+* load glass data set
+* select the feature column
+* select the target column
+* using train_test_split() to split data 
+* using LinearSVC() to create SVM model 
+* using fit() to train data
 ### CODE:
 ![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP4/Documentation/screen/code3.JPG)
 ![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP4/Documentation/screen/code32.JPG)
