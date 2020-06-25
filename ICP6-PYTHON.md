@@ -3,12 +3,14 @@
 * Data Description : https://umkc.box.com/s/okcxw829g3m5efkljbtwpoft23bmvvnw 
 
 ### import libraries
-'''python
-import pandas as pd 
+```python
+  import pandas as pd 
 import matplotlib.pyplot as plt
 from pathlib import Path
 from sklearn.decomposition import PCA
-from sklearn.cluster import KMeans'''
+from sklearn.cluster import KMeans
+```
+
 
 
 
