@@ -4,7 +4,7 @@
 
 ### import libraries
 ```python
-  import pandas as pd 
+import pandas as pd 
 import matplotlib.pyplot as plt
 from pathlib import Path
 from sklearn.decomposition import PCA
