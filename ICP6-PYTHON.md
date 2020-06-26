@@ -19,6 +19,7 @@ from sklearn.preprocessing import StandardScaler
 dataset = pd.read_csv('dataset/CC.csv')
 print(dataset.head(5))
 ```
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP6/Documentation/out0-head.JPG)
 ### see how many samples we have of each tenure(how many classes we have in target)
 ```python
 print(dataset["TENURE"].value_counts())
