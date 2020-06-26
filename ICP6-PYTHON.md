@@ -143,3 +143,5 @@ print(score)
 ```
 
 ![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP6/Documentation/kmean%2Bpca-score.JPG)
+
+The score is improved from 0.26728393528907846 to 0.3820903692286105 with PCA + KMEAN
