@@ -107,7 +107,16 @@ scaler = StandardScaler()
 scaler.fit(x)
 x_scaler = scaler.transform(x)
 
+km = KMeans(n_clusters=3)
+km.fit(x_scaler)
+y_cluster_kmeans = km.predict(x_scaler)
+score = metrics.silhouette_score(x_scaler, y_cluster_kmeans)
+print("silhouette score after scaler")
+print(score)
+
 ```
+
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP6/Documentation/out-score-before-scaling.JPG)
 ***
 # 4.Apply PCA on the same dataset.
 
@@ -121,6 +130,9 @@ print(fdf)
 ```
 ![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP6/Documentation/out8-pca.JPG)
 
+## BONUS POINTS
+### Apply kmeans algorithm on the PCA result and report your observation if the score improved or not?
+
 ```python
 print("silhouette score after scaler and PCA")
 km = KMeans(n_clusters=3)
@@ -130,4 +142,4 @@ score = metrics.silhouette_score(x_pca, y_cluster_kmeans)
 print(score)
 ```
 
-![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP6/Documentation/out9-sil-after.JPG)
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP6/Documentation/kmean%2Bpca-score.JPG)
