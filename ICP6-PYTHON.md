@@ -7,10 +7,10 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 from pathlib import Path
-from sklearn.decomposition import PCA
 from sklearn.cluster import KMeans
 from sklearn import metrics
 from sklearn.preprocessing import StandardScaler
+from sklearn.decomposition import PCA
 ```
 
 ### Read the data using pd.read_csv from panda library
