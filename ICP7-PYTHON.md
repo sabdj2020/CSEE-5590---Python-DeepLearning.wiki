@@ -46,6 +46,8 @@ svm_score = metrics.accuracy_score(test.target, predicted)
 print("svm model accuracy is: ", svm_score)
 ```
 
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP7/Documentation/screen/output1.JPG)
+
 **task2**
 
 2. Extract data using BeautifulSoup from the given url https://en.wikipedia.org/wiki/Google and parse it from html to text format
@@ -72,6 +74,9 @@ if __name__ == '__main__':
 
 ```
 
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP7/Documentation/screen/output2.JPG)
+
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP7/Documentation/screen/output22.JPG)
 **task3**
 
 4. Apply the following on the “input.txt” and show output:
@@ -188,3 +193,7 @@ if __name__ == '__main__':
     trigram(sentence, stokens)
     ner(stokens)
 ```
+
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP7/Documentation/screen/output3.JPG)
+
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/ICP7/Documentation/screen/output33.JPG)
