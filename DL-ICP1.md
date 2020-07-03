@@ -51,7 +51,7 @@ print(my_first_nn.evaluate(X_test, Y_test))
 
 
 ```
-
+### output after adding dense layers to the code source
 ![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP1/Documentation/screen/output1.JPG)
 
 ## task2: Change the data source to Breast Cancer dataset * available in the source and make required changes
@@ -87,7 +87,7 @@ print(my_first_nn.summary())
 print(my_first_nn.evaluate(X_test, Y_test, verbose=0))
 
 ```
-
+### output after changing the source code to breastcancer.csv dataset
 ![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP1/Documentation/screen/output2.JPG)
 ## task3: Normalize the data before feeding the data to the model and check how the normalization change your accuracy (code given below).
 ```python
@@ -125,6 +125,6 @@ print(my_first_nn.summary())
 print(my_first_nn.evaluate(X_test, Y_test, verbose=0))
 
 ```
-
+### output after scaling and fitting the model with scaled datas
 ![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP1/Documentation/screen/output3.JPG)
 
