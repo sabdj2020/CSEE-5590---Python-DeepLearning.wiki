@@ -80,7 +80,7 @@ plt.xlabel('num of epoch')
 plt.legend(['train', 'test'], loc='upper left')
 plt.show()
 ```
-
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP2/Documentation/output1.JPG)
 
 ### accuracy vs validation accuracy
 ```python
@@ -92,7 +92,7 @@ plt.xlabel('numer of epochs')
 plt.legend(['train', 'test'], loc='upper left')
 plt.show()
 ```
-
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP2/Documentation/output2.JPG)
 
 ### Task2: plot one of the images in the test data, and then do inferencing to check what is the prediction of the model on that single image in the test data
 
@@ -106,7 +106,7 @@ print("prediction in the test data: ", prediction)
 [test_loss, test_acc] = model.evaluate(test_data, test_labels_one_hot)
 print("Testing data Evaluation : Loss = {}, accuracy = {}".format(test_loss, test_acc))
 ```
-
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP2/Documentation/output3.JPG)
 ### Task3:We had used 2 hidden layers and relu activation. Try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens
 
 ```python
@@ -128,7 +128,9 @@ history = model.fit(train_data, train_labels_one_hot, batch_size=256, epochs=20,
 
 ```
 
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP2/Documentation/output4.JPG)
 
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP2/Documentation/output5.JPG)
 ### Task4:We had used 2 hidden layers and relu activation. Try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens
 
 I removed the scaling step
@@ -151,3 +153,8 @@ test_data.astype('float')
 train_labels_one_hot = to_categorical(train_labels)
 test_labels_one_hot = to_categorical(test_labels)
 ```
+
+
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP2/Documentation/output6.JPG)
+
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP2/Documentation/output7.JPG)
