@@ -68,7 +68,7 @@ print(history.history.keys())
 ```
 
 ### Task1: using the history object "**history**" in the source code, plot the loss and accuracy for both training data and validation data. 
-### loss vs validation loss
+### Training loss vs validation loss
 
 ```python
 # using history object for plotting loss
@@ -82,7 +82,7 @@ plt.show()
 ```
 ![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP2/Documentation/output1.JPG)
 
-### accuracy vs validation accuracy
+### training Accuracy vs validation Accuracy
 ```python
 plt.plot(history.history['accuracy'])
 plt.plot(history.history['val_accuracy'])
