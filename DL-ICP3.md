@@ -13,7 +13,7 @@
 ### Question1:In the code provided there are three mistake which stop the code to get run successfully; find those mistakes and explain why they need to be corrected to be able to get the code run 
 
 * change input dimension = 2000
-* Changes the number of neurons of the last layer to 3
+* Changes the number of neurons of the last layer to 3 (neg, pos and unsup for thelabel target )
 * Change activation function for the last layer to softmax 
 ```python
 model.add(layers.Dense(300,input_dim=2000, activation='relu')) 
