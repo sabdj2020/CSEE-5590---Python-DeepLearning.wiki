@@ -72,6 +72,8 @@ plt.legend(['train', 'test'], loc='upper left')
 plt.show()
 ```
 
+-At a certain point the accuracy in test data is increasing, and accuracy in train data is decreasing
+
 ![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP3/Documentation/screen/plot1.JPG)
 
 ```python
@@ -85,6 +87,8 @@ plt.xlabel('epochs')
 plt.legend(['train', 'test'], loc='upper left')
 plt.show()
 ```
+
+
 
 
 ![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP3/Documentation/screen/plot2.JPG)
