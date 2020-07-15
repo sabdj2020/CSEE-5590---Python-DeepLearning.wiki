@@ -31,17 +31,54 @@ print(max_review_len)
 #tokenizing data
 tokenizer = Tokenizer(num_words=max_review_len)
 tokenizer.fit_on_texts(sentences)
-# getting the vocabulary of data
-sentences1 = tokenizer.texts_to_matrix(sentences)
 ```
 
 ```python
-# split data into train and test
-X_train, X_test, y_train, y_test = train_test_split(sentences1, y, test_size=0.25, random_state=1000)
-
-# Number of features
+# Number of features, getting vocabulary
 input_dim = max_review_len
 vocab_size = len(tokenizer.word_index) + 1
 sentences = tokenizer.texts_to_sequences(sentences)
 padded_docs = pad_sequences(sentences, maxlen=max_review_len)
+
+# split data into train and test
+X_train, X_test, y_train, y_test = train_test_split(padded_docs, y, test_size=0.25, random_state=1000)
 ```
+
+### question3: Apply the code on 20_newsgroup data set we worked in the previous classes
+
+```python
+df = fetch_20newsgroups(subset='train', shuffle=True, categories=cats)
+sentences=df.data
+y=df.target
+```
+
+### Bonus question1:Plot the loss and accuracy using history object
+```python
+# Plot the accuracy using history object
+# For accuracy values
+plt.plot(history.history['acc'])
+plt.plot(history.history['val_acc'])
+plt.title('accuracy model')
+plt.ylabel('accuracy')
+plt.xlabel('epochs')
+plt.legend(['train', 'test'], loc='upper left')
+plt.show()
+```
+
+```python
+# Plot the loss using history object
+
+plt.plot(history.history['loss'])
+plt.plot(history.history['val_loss'])
+plt.title('loss model')
+plt.ylabel('loss')
+plt.xlabel('epochs')
+plt.legend(['train', 'test'], loc='upper left')
+plt.show()
+```
+
+### OUTPUT
+
+
+
+
