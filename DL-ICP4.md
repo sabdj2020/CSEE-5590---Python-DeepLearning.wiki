@@ -87,12 +87,28 @@ scores = model.evaluate(X_test, y_test, verbose=0)
 print("Accuracy: %.2f%%" % (scores[1]*100))
 ```
 
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP4/Documentation/out1.JPG)
+
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP4/Documentation/out2.JPG)
+
+
+
 Did the performance change? yes
 
 
 ### predict the first 4 image of the test data. Then, print the actual label for those 4 images (label means the probability associated with them) to check if the model predicted correctly or not
 
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP4/Documentation/code2.JPG)
+
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP4/Documentation/out3.JPG)
+
 ### Visualize Loss and Accuracy using the history object
+
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP4/Documentation/code3.JPG)
+
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP4/Documentation/output-plot-acc.JPG)
+
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP4/Documentation/output-plot-loss.JPG)
 
 
 
