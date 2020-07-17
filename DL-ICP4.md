@@ -1,4 +1,4 @@
-### Question1:add to the model
+### Question1: Creating a model and add to the model
 
 ```python
 # QUESTION1: 
@@ -63,3 +63,24 @@ model.add(Dropout(0.2))
 model.add(Dense(num_classes, activation='softmax'))
 
 ```
+
+### Did the performance change?
+
+```python
+# Compile model
+epochs = 2
+lrate = 0.01
+decay = lrate/epochs
+sgd = SGD(lr=lrate, momentum=0.9, decay=decay, nesterov=False)
+model.compile(loss='categorical_crossentropy', optimizer=sgd, metrics=['accuracy'])
+print(model.summary())
+# Fit the model
+model.fit(X_train, y_train, validation_data=(X_test, y_test), epochs=epochs, batch_size=128)
+# save the model
+model.save('cifar10.h5')
+# Final evaluation of the model
+model = load_model('cifar10.h5')
+scores = model.evaluate(X_test, y_test, verbose=0)
+print("Accuracy: %.2f%%" % (scores[1]*100))
+```
+
