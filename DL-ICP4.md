@@ -1,4 +1,7 @@
-### Question1: Creating a model and add to the model
+### Question1: Creating a model and add to the model and see performance of new model compared to the model in this below link:
+Source Code: 
+https://umkc.box.com/s/0jkz2eljon8v374xgy1f6b4ooni0bx3t
+
 
 ```python
 # QUESTION1: 
@@ -64,7 +67,7 @@ model.add(Dense(num_classes, activation='softmax'))
 
 ```
 
-### Did the performance change?
+### fit and Evaluate the model?
 
 ```python
 # Compile model
@@ -83,4 +86,13 @@ model = load_model('cifar10.h5')
 scores = model.evaluate(X_test, y_test, verbose=0)
 print("Accuracy: %.2f%%" % (scores[1]*100))
 ```
+
+Did the performance change? yes
+
+
+### predict the first 4 image of the test data. Then, print the actual label for those 4 images (label means the probability associated with them) to check if the model predicted correctly or not
+
+### Visualize Loss and Accuracy using the history object
+
+
 
