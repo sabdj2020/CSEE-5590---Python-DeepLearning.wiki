@@ -33,9 +33,11 @@ print(numpy.where(max(out[0])), ":", (max(out[0])))
 print(numpy.argmax(out))
 print(mod.summary())
 ```
+[question1-entire code source](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP5/question1.ipynb)
 
+### OUTPUT
 
-
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP5/documentation/out1.JPG)
 
 
 ### Question2: Apply GridSearchCV on the source code provided in the class
@@ -51,7 +53,9 @@ grid_result= grid.fit(X_train, Y_train,batch_size=32)
 print("Best: %f using %s" % (grid_result.best_score_, grid_result.best_params_))
 ```
 
+[question2-complete source code](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP5/question2.ipynb)
 
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP5/documentation/out2.JPG)
 ### Question3: Apply the code on spam data set available in the source code (text classification on the spam.csv data set)
 
 ```python
@@ -80,4 +84,7 @@ print(model.metrics_names[0], ":", score)
 print(model.metrics_names[1], ":", acc)
 ```
 
+[question3-complete code source](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP5/question3.ipynb)
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP5/documentation/code3.JPG)
 
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP5/documentation/out3.JPG)
