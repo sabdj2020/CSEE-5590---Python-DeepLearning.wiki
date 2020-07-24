@@ -131,3 +131,28 @@ plt.show()
 ![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP6/Documentation/out23.JPG)
 
 
+### BONUS
+Visualize the compressed version of the input data in the middle layer
+
+autoencoder
+
+```python
+#Bonus question
+# visualize the compressed in hidden layer
+plt.imshow(encod_img[0].reshape(16,2))
+plt.show
+```
+
+denosing autoencoder:
+
+```python
+ #BONUS QUESTION
+    # visualize encoded 
+    ax = plt.subplot(4, n, i + 1 + n + n)
+    plt.imshow(encoded_imgs[i].reshape(16, 2))
+    plt.gray()
+    ax.get_xaxis().set_visible(False)
+    ax.get_yaxis().set_visible(False)
+```
+
+
