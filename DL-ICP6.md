@@ -7,7 +7,7 @@ https://umkc.box.com/s/l8ur55nwzrcs8ligh6fqm5yfmg0ea7ov
 4. plot loss and accuracy using the history object
 
 ### Bonus question
-Visualize the compressed version of the input data in the middle layer
+Visualize the compressed version of data in the middle layer
 
 ### 1. Add one more hidden layer to autoencoder
 ```python
