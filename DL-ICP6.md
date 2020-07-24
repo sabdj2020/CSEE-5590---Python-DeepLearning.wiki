@@ -49,7 +49,6 @@ plt.show
 ```
 ![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP6/Documentation/out12.JPG)
 
-![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP6/Documentation/out13.JPG)
 
 
 ### 3. Repeat the question 2 on the denoisening autoencoder
@@ -142,7 +141,7 @@ autoencoder
 plt.imshow(encod_img[0].reshape(16,2))
 plt.show
 ```
-
+![](![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP6/Documentation/out13.JPG))
 denosing autoencoder:
 
 ```python
