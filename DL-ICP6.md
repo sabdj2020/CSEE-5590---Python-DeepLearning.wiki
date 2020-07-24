@@ -22,6 +22,10 @@ decoded_layer = Dense(8 * encoding_dim, activation='relu')(added_layer)
 decoded = Dense(784, activation='sigmoid')(decoded_layer)```
 ```
 
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP6/Documentation/out11.JPG)
+
+
+
 ### 2. Do the prediction on the test data and then visualize one of the reconstructed version of that test data. Also, visualize the same test data before reconstruction using Matplotlib
 ```python
 # prediction on test data
@@ -43,6 +47,10 @@ plt.show()
 plt.imshow(encod_img[0].reshape(16,2))
 plt.show
 ```
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP6/Documentation/out12.JPG)
+
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP6/Documentation/out13.JPG)
+
 
 ### 3. Repeat the question 2 on the denoisening autoencoder
 
@@ -91,6 +99,8 @@ for i in range(n):
 plt.show()
 ```
 
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP6/Documentation/out22.JPG)
+
 ### 4. plot loss and accuracy using the history object
 
 ```python
@@ -112,4 +122,12 @@ plt.xlabel('number of epochs')
 plt.legend(['train', 'test'], loc='upper left')
 plt.show()
 ```
+**autoencoder Output **
+
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP6/Documentation/out14.JPG)
+
+**denosing encoder output**
+
+![](https://github.com/sabdj2020/CSEE-5590---Python-DeepLearning/blob/master/DL-ICP6/Documentation/out23.JPG)
+
 
